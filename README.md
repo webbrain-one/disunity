@@ -1,3 +1,5 @@
+
+
 # disunity: static IL2CPP metadata extraction
 
 ## Overview
@@ -192,9 +194,9 @@ Tested against 1,067 real-world Unity IL2CPP samples from production Android app
 | Version   | Unity         | Samples   | Pass      | Rate      |
 | --------- | ------------- | --------- | --------- | --------- |
 | v24       | 2017.1-2019.4 | 39        | 37        | 94%       |
-| v27       | 2020.2-2021.1 | 45        | 45        | 100%      |
+| v27       | 2020.2-2021.1 | 45        | 45        | 100%       |
 | v29       | 2021.2+       | 176       | 175       | 99%       |
-| v31       | 2022.1+       | 806       | 806       | 100%      |
+| v31       | 2022.1+       | 806       | 806       | 100%       |
 | **Total** | **all**       | **1,067** | **1,063** | **99.6%** |
 
 The 4 failures:
@@ -248,6 +250,8 @@ disunity meta libil2cpp.so global-metadata.dat
 
 disunity ghidra libil2cpp.so global-metadata.dat
 ```
+
+Each command writes its output to a `<binary_name>.disunity/` directory.
 
 ## Build
 
